@@ -14,9 +14,14 @@ Local video clipping tool for Android (Termux) supporting English, Hindi, and Hi
    pkg update && pkg install -y git
 git clone https://github.com/itznaveenchaudhary/Lite-clipper.git
 cd Lite-clipper
+unzip lite-cliper.zip
+(When it asks replace README.md? [y]es, [n]o, [A]ll, [N]one, [r]ename:, type n and press Enter to keep the new README.md from GitHub.)
 bash setup.sh
 termux-wake-lock
 python app.py
+At startup, it will ask about your API key:
+​Enter 1 to paste a Gemini API key (for cloud features like Gemini Hinglish Romanization).
+​Enter 0 to run in local-only mode without an API key.
 Then open your browser(chrome recomended)
 http://127.0.0.1:8765
 
